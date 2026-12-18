@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "status": "hand_written_placeholder",
+    "note": "Bu örnekler counterfactual_history_reasoning veri setinden DEĞİL, proje ekibi tarafından elle yazılmış yapı örnekleridir. scripts/prepare_datasets.py veri seti erişilebilir olduğunda bu dosyayı veri setinden türetilmiş kısa örneklerle değiştirir. WhatIfBench içeriği buraya KONULMAZ."
+  },
+  "examples": [
+    {
+      "intervention": "Bir liman kenti ticaret vergisini kaldırır (kurgusal örnek).",
+      "intervention_year": 1600,
+      "new_events": [
+        {"id": "x_e1", "year": 1602, "title": "Tüccar göçü", "kind": "hypothetical", "horizon": "short", "certainty": "medium", "caused_by": ["x_iv"], "rationale": "Vergi avantajı komşu limanlardaki tüccarları çeker."},
+        {"id": "x_e2", "year": 1615, "title": "Rakip limanların karşı önlemi", "kind": "hypothetical", "horizon": "medium", "certainty": "low", "caused_by": ["x_e1"], "rationale": "Gelir kaybeden komşu şehirler kendi vergilerini düşürür veya yasak koyar."}
+      ]
+    }
+  ]
+}

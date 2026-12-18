@@ -1,0 +1,37 @@
+[
+  {
+    "veri seti": "TimeShift seed KB",
+    "erişim": "yerel",
+    "kullanım": "RAG – gerçek tarih",
+    "kayıt": 58,
+    "not": "Wikipedia özetleri (CC BY-SA)"
+  },
+  {
+    "veri seti": "HistoryBank (GitHub)",
+    "erişim": "ok",
+    "kullanım": "RAG (planlanan)",
+    "kayıt": 0,
+    "not": "Depoda veri dosyası yok; yalnızca Wikipedia/OnThisDay ön işleme kodu var (2026-12-17, git clone --depth 1, 2.2 MB, LICENSE dosyası yok)."
+  },
+  {
+    "veri seti": "counterfactual_history_reasoning",
+    "erişim": "doğrulanmadı",
+    "kullanım": "few-shot (sentetik)",
+    "kayıt": "—",
+    "not": "Geliştirme ortamından huggingface.co'ya erişim engelliydi; scripts/download_datasets.py kullanıcı bilgisayarında çalıştırılmalı."
+  },
+  {
+    "veri seti": "WhatIfBench",
+    "erişim": "doğrulanmadı",
+    "kullanım": "bağımsız değerlendirme",
+    "kayıt": "—",
+    "not": "Geliştirme ortamından huggingface.co'ya erişim engelliydi; scripts/download_datasets.py kullanıcı bilgisayarında çalıştırılmalı."
+  },
+  {
+    "veri seti": "EventKG",
+    "erişim": "manuel",
+    "kullanım": "bilgi grafiği (planlanan)",
+    "kayıt": "—",
+    "not": "Çok GB; otomatik indirilmedi"
+  }
+]

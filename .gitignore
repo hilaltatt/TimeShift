@@ -1,0 +1,13 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/*.db
+data/cache/
+data/raw/
+data/evaluation/whatifbench/
+data/evaluation/whatifbench_history.jsonl
+evaluation/results/benchmark_results.*
+.streamlit/secrets.toml

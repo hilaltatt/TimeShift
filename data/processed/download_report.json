@@ -1,0 +1,25 @@
+{
+  "counterfactual_history_reasoning": {
+    "access": "failed",
+    "error": "ProxyError: 403 Forbidden (agent proxy: no rule or network setting allows this host)",
+    "role": "few-shot yapı örnekleri (sentetik)",
+    "note": "Geliştirme ortamının ağ politikası huggingface.co'yu engelledi; kullanıcının bilgisayarında tekrar çalıştırılmalı."
+  },
+  "WhatIfBench": {
+    "access": "failed",
+    "error": "ProxyError: 403 Forbidden (agent proxy: no rule or network setting allows this host)",
+    "role": "bağımsız değerlendirme",
+    "note": "Geliştirme ortamının ağ politikası huggingface.co'yu engelledi; kullanıcının bilgisayarında tekrar çalıştırılmalı."
+  },
+  "HistoryBank": {
+    "access": "ok",
+    "data_files_found": 0,
+    "note": "Depoda veri dosyası yok; yalnızca Wikipedia/OnThisDay ön işleme kodu var (2026-12-17, git clone --depth 1, 2.2 MB, LICENSE dosyası yok).",
+    "checked_from": "geliştirme ortamı"
+  },
+  "EventKG": {
+    "access": "manual",
+    "url": "https://eventkg.l3s.uni-hannover.de/data.html",
+    "note": "EventKG tam sürümü çok GB boyutundadır; otomatik indirilmez. Küçük alt küme için kullanıcı onayı gerekir."
+  }
+}

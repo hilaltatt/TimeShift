@@ -1,0 +1,159 @@
+{
+ "_meta": {
+  "description": "Rule-based anachronism hints. earliest_year = approximate year the technology first existed in real history (see url). A hypothetical event that mentions the technology more than 'tolerance_years' before that year is flagged as a WARNING, not an error: alternative history may legitimately accelerate technology, but it must then be explained.",
+  "tolerance_years": 10,
+  "matching": "Each term is a case-insensitive regular expression matched at a word start (prefix match, so Turkish suffixes still match)."
+ },
+ "technologies": [
+  {
+   "name": "printing press (movable metal type)",
+   "earliest_year": 1440,
+   "terms": [
+    "matbaa",
+    "printing press",
+    "movable type",
+    "hareketli harf"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Printing_press"
+  },
+  {
+   "name": "steam engine",
+   "earliest_year": 1712,
+   "terms": [
+    "buhar makinesi",
+    "steam engine",
+    "buharlı"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Newcomen_atmospheric_engine"
+  },
+  {
+   "name": "railway locomotive",
+   "earliest_year": 1804,
+   "terms": [
+    "lokomotif",
+    "locomotive",
+    "demiryolu",
+    "railway"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Locomotive"
+  },
+  {
+   "name": "electrical telegraph",
+   "earliest_year": 1837,
+   "terms": [
+    "telgraf",
+    "telegraph"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Electrical_telegraph"
+  },
+  {
+   "name": "telephone",
+   "earliest_year": 1876,
+   "terms": [
+    "telefon",
+    "telephone"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Invention_of_the_telephone"
+  },
+  {
+   "name": "automobile",
+   "earliest_year": 1886,
+   "terms": [
+    "otomobil",
+    "automobile",
+    "motorlu araç"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Car"
+  },
+  {
+   "name": "radio",
+   "earliest_year": 1895,
+   "terms": [
+    "radyo",
+    "radio",
+    "telsiz"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Invention_of_radio"
+  },
+  {
+   "name": "powered aircraft",
+   "earliest_year": 1903,
+   "terms": [
+    "uçak",
+    "airplane",
+    "aircraft",
+    "motorlu uçuş"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Wright_Flyer"
+  },
+  {
+   "name": "television",
+   "earliest_year": 1927,
+   "terms": [
+    "televizyon",
+    "television"
+   ],
+   "url": "https://en.wikipedia.org/wiki/History_of_television"
+  },
+  {
+   "name": "penicillin / antibiotics",
+   "earliest_year": 1928,
+   "terms": [
+    "penisilin",
+    "penicillin",
+    "antibiyotik",
+    "antibiotic"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Penicillin"
+  },
+  {
+   "name": "electronic computer",
+   "earliest_year": 1943,
+   "terms": [
+    "bilgisayar",
+    "computer"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Computer"
+  },
+  {
+   "name": "nuclear weapon",
+   "earliest_year": 1945,
+   "terms": [
+    "atom bombası",
+    "nükleer",
+    "nuclear",
+    "atomic bomb"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Nuclear_weapon"
+  },
+  {
+   "name": "artificial satellite",
+   "earliest_year": 1957,
+   "terms": [
+    "uydu(?!r)",
+    "satellite"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Sputnik_1"
+  },
+  {
+   "name": "internet (ARPANET)",
+   "earliest_year": 1969,
+   "terms": [
+    "internet",
+    "arpanet"
+   ],
+   "url": "https://en.wikipedia.org/wiki/ARPANET"
+  },
+  {
+   "name": "mobile phone",
+   "earliest_year": 1973,
+   "terms": [
+    "cep telefonu",
+    "mobile phone",
+    "akıllı telefon",
+    "smartphone"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Mobile_phone"
+  }
+ ]
+}

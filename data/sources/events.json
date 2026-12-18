@@ -1,0 +1,200 @@
+[
+  {
+    "id": "fall_of_constantinople",
+    "name_tr": "İstanbul'un Fethi",
+    "name_en": "Fall of Constantinople",
+    "year": 1453,
+    "date": "29 Mayıs 1453",
+    "category": "war_politics",
+    "short_desc_tr": "II. Mehmed komutasındaki Osmanlı ordusu, yaklaşık iki aylık kuşatmanın ardından Bizans'ın başkenti Konstantinopolis'i aldı.",
+    "actors": ["II. Mehmed", "XI. Konstantinos Palaiologos", "Giovanni Giustiniani", "Urban (top döküm ustası)"],
+    "keywords_tr": ["istanbul", "fetih", "fethi", "konstantinopolis", "bizans", "osmanlı", "fatih", "mehmed", "kuşatma", "top", "surlar"],
+    "keywords_en": ["constantinople", "fall", "byzantine", "ottoman", "mehmed", "siege", "cannon", "walls", "istanbul"],
+    "divergence_year": 1453,
+    "preset_interventions": [
+      {"title": "Venedik donanması zamanında yetişir", "description": "Venedik ve Ceneviz'den gelen büyük bir yardım donanması kuşatmanın ilk haftalarında şehre ulaşır.", "year": 1453},
+      {"title": "Urban, Bizans'a hizmet eder", "description": "Top döküm ustası Urban'ın ücreti Bizans tarafından ödenir ve büyük toplar surları savunmak için dökülür.", "year": 1452},
+      {"title": "Kuşatma bir yıl ertelenir", "description": "II. Mehmed kuşatmayı 1454 baharına erteler; Bizans diplomatik yardım için zaman kazanır.", "year": 1453}
+    ]
+  },
+  {
+    "id": "columbus_americas",
+    "name_tr": "Kolomb'un Amerika'ya Ulaşması",
+    "name_en": "Columbus reaches the Americas",
+    "year": 1492,
+    "date": "12 Ekim 1492",
+    "category": "exploration",
+    "short_desc_tr": "Kastilya tacının desteklediği Kristof Kolomb, Atlantik'i geçerek Bahamalar'daki bir adaya ulaştı.",
+    "actors": ["Kristof Kolomb", "I. Isabel", "II. Fernando", "Taíno halkı"],
+    "keywords_tr": ["kolomb", "amerika", "keşif", "atlantik", "kastilya", "ispanya", "yeni dünya", "sefer"],
+    "keywords_en": ["columbus", "americas", "voyage", "atlantic", "castile", "spain", "new world", "taino"],
+    "divergence_year": 1492,
+    "preset_interventions": [
+      {"title": "Kastilya seferi reddeder", "description": "I. Isabel, Kolomb'un önerisini maliyet gerekçesiyle kesin olarak geri çevirir.", "year": 1492},
+      {"title": "Portekiz seferi finanse eder", "description": "Kolomb'un Atlantik projesi Kastilya yerine Portekiz tacı tarafından desteklenir.", "year": 1492},
+      {"title": "Filo fırtınada geri döner", "description": "Filo Kanarya Adaları'ndan sonra ağır hasar alır ve sefer bir sonraki yıla kalır.", "year": 1492}
+    ]
+  },
+  {
+    "id": "printing_press_spread",
+    "name_tr": "Matbaanın Avrupa'da Yaygınlaşması",
+    "name_en": "Spread of the printing press in Europe",
+    "year": 1450,
+    "date": "yaklaşık 1450",
+    "category": "culture",
+    "short_desc_tr": "Johannes Gutenberg'in Mainz'da geliştirdiği hareketli metal harfli baskı yöntemi kısa sürede Avrupa'ya yayıldı.",
+    "actors": ["Johannes Gutenberg", "Johann Fust", "Peter Schöffer", "Aldus Manutius"],
+    "keywords_tr": ["matbaa", "baskı", "gutenberg", "kitap", "hareketli harf", "mainz", "incil", "yayın"],
+    "keywords_en": ["printing", "press", "gutenberg", "movable type", "mainz", "bible", "book", "incunabula"],
+    "divergence_year": 1450,
+    "preset_interventions": [
+      {"title": "Fust davası Gutenberg'i iflas ettirmez", "description": "Gutenberg, Fust ile anlaşmazlığı uzlaşmayla çözer ve atölyesinin denetimini elinde tutar.", "year": 1455},
+      {"title": "Kilise baskıyı lisansa bağlar", "description": "Papalık, matbaaları erken dönemde sıkı lisans sistemine bağlayarak yayılmayı yavaşlatır.", "year": 1460},
+      {"title": "Matbaa İstanbul'a erken ulaşır", "description": "Bir Mainz ustası 1470'lerde İstanbul'a davet edilir ve Arap harfli baskı denemeleri başlar.", "year": 1475}
+    ]
+  },
+  {
+    "id": "french_revolution",
+    "name_tr": "Fransız Devrimi",
+    "name_en": "French Revolution",
+    "year": 1789,
+    "date": "14 Temmuz 1789",
+    "category": "social",
+    "short_desc_tr": "Mali kriz ve toplumsal gerilimler, 1789'da Etats-Généraux'nun toplanmasına ve Bastille'in ele geçirilmesine yol açtı.",
+    "actors": ["XVI. Louis", "Marie Antoinette", "Maximilien Robespierre", "Lafayette", "Jacques Necker"],
+    "keywords_tr": ["fransız devrimi", "devrim", "bastille", "fransa", "kral", "louis", "insan hakları", "etats generaux"],
+    "keywords_en": ["french revolution", "bastille", "france", "louis xvi", "estates general", "national assembly", "rights of man"],
+    "divergence_year": 1789,
+    "preset_interventions": [
+      {"title": "Necker görevden alınmaz", "description": "XVI. Louis, Temmuz 1789'da maliye bakanı Necker'i görevde tutar ve reform programını destekler.", "year": 1789},
+      {"title": "Kral anayasal monarşiyi erken kabul eder", "description": "Kral, Haziran 1789'da Ulusal Meclis'i tanır ve İngiltere tipi bir anayasal düzene razı olur.", "year": 1789},
+      {"title": "Varennes kaçışı başarılı olur", "description": "Kraliyet ailesi 1791'de sınırı geçmeyi başarır ve Avusturya'ya ulaşır.", "year": 1791}
+    ]
+  },
+  {
+    "id": "industrial_revolution",
+    "name_tr": "Sanayi Devrimi",
+    "name_en": "Industrial Revolution",
+    "year": 1769,
+    "date": "yaklaşık 1760–1840",
+    "category": "social",
+    "short_desc_tr": "Britanya'da buhar gücü, mekanik dokuma ve fabrika sistemi üretimi kökten değiştirdi.",
+    "actors": ["James Watt", "Matthew Boulton", "Richard Arkwright", "James Hargreaves"],
+    "keywords_tr": ["sanayi devrimi", "buhar", "buhar makinesi", "fabrika", "watt", "tekstil", "dokuma", "kömür", "britanya"],
+    "keywords_en": ["industrial revolution", "steam engine", "watt", "factory", "textile", "spinning", "coal", "britain", "arkwright"],
+    "divergence_year": 1769,
+    "preset_interventions": [
+      {"title": "Watt'ın patenti reddedilir", "description": "James Watt'ın ayrı yoğuşturuculu buhar makinesi patenti 1769'da kabul edilmez.", "year": 1769},
+      {"title": "Fabrika işçiliğine erken düzenleme", "description": "Parlamento 1780'lerde çalışma saatlerini ve çocuk işçiliğini sınırlayan yasalar çıkarır.", "year": 1785},
+      {"title": "Buhar teknolojisi Fransa'da gelişir", "description": "Watt, Boulton yerine Fransız bir ortakla çalışır ve üretim Fransa'da başlar.", "year": 1774}
+    ]
+  },
+  {
+    "id": "telephone_invention",
+    "name_tr": "Telefonun Geliştirilmesi",
+    "name_en": "Invention of the telephone",
+    "year": 1876,
+    "date": "7 Mart 1876",
+    "category": "science_tech",
+    "short_desc_tr": "Alexander Graham Bell'e telefon patenti verildi; birkaç gün sonra ilk başarılı konuşma iletimi gerçekleştirildi.",
+    "actors": ["Alexander Graham Bell", "Elisha Gray", "Thomas Watson", "Antonio Meucci"],
+    "keywords_tr": ["telefon", "bell", "patent", "iletişim", "ses", "elisha gray", "meucci"],
+    "keywords_en": ["telephone", "bell", "patent", "elisha gray", "communication", "meucci", "watson"],
+    "divergence_year": 1876,
+    "preset_interventions": [
+      {"title": "Patenti Elisha Gray alır", "description": "Elisha Gray'in başvurusu Bell'den önce işleme alınır ve patent Gray'e verilir.", "year": 1876},
+      {"title": "Western Union patenti satın alır", "description": "Western Union, 1876'da Bell'in patentini satın alma teklifini kabul eder.", "year": 1876},
+      {"title": "Meucci'nin başvurusu yenilenir", "description": "Antonio Meucci geçici patent başvurusunu yenileyecek parayı bulur.", "year": 1874}
+    ]
+  },
+  {
+    "id": "wright_flight",
+    "name_tr": "Wright Kardeşler'in Motorlu Uçuşu",
+    "name_en": "Wright brothers' first powered flight",
+    "year": 1903,
+    "date": "17 Aralık 1903",
+    "category": "science_tech",
+    "short_desc_tr": "Wright Kardeşler, Kitty Hawk yakınlarında havadan ağır, motorlu ve kontrollü ilk sürekli uçuşu gerçekleştirdi.",
+    "actors": ["Orville Wright", "Wilbur Wright", "Charles Taylor", "Octave Chanute"],
+    "keywords_tr": ["wright", "uçuş", "uçak", "kitty hawk", "havacılık", "motorlu uçuş"],
+    "keywords_en": ["wright", "flight", "airplane", "aircraft", "kitty hawk", "aviation", "flyer"],
+    "divergence_year": 1903,
+    "preset_interventions": [
+      {"title": "Uçuş denemesi başarısız olur", "description": "Flyer, 17 Aralık 1903'te kalkışta ağır hasar görür ve kardeşler projeyi uzun süre askıya alır.", "year": 1903},
+      {"title": "Wright'lar patent savaşına girmez", "description": "Kardeşler tasarımlarını açıkça paylaşır ve uzun patent davalarından kaçınır.", "year": 1906},
+      {"title": "ABD ordusu erken sözleşme imzalar", "description": "ABD Savaş Bakanlığı, 1905'te Wright uçağı için kapsamlı bir sözleşme yapar.", "year": 1905}
+    ]
+  },
+  {
+    "id": "ww1_outbreak",
+    "name_tr": "Birinci Dünya Savaşı'nın Başlaması",
+    "name_en": "Outbreak of the First World War",
+    "year": 1914,
+    "date": "28 Haziran – 4 Ağustos 1914",
+    "category": "war_politics",
+    "short_desc_tr": "Arşidük Franz Ferdinand'ın Saraybosna'da öldürülmesi, ittifak sistemleri üzerinden genel bir Avrupa savaşına dönüştü.",
+    "actors": ["Franz Ferdinand", "Gavrilo Princip", "II. Wilhelm", "Franz Joseph", "II. Nikolay"],
+    "keywords_tr": ["birinci dünya savaşı", "savaş", "saraybosna", "franz ferdinand", "suikast", "temmuz krizi", "ittifak"],
+    "keywords_en": ["world war", "first world war", "sarajevo", "franz ferdinand", "assassination", "july crisis", "alliance"],
+    "divergence_year": 1914,
+    "preset_interventions": [
+      {"title": "Suikast girişimi başarısız olur", "description": "Franz Ferdinand'ın arabası yanlış sokağa sapmaz ve Princip fırsat bulamaz.", "year": 1914},
+      {"title": "Sırbistan ültimatomu tümüyle kabul eder", "description": "Sırbistan, Avusturya-Macaristan ültimatomunun tüm maddelerini kabul eder.", "year": 1914},
+      {"title": "Britanya tarafsız kalır", "description": "Britanya, Belçika'nın işgaline rağmen savaşa girmemeyi seçer.", "year": 1914}
+    ]
+  },
+  {
+    "id": "sputnik_launch",
+    "name_tr": "Sputnik 1'in Fırlatılması",
+    "name_en": "Launch of Sputnik 1",
+    "year": 1957,
+    "date": "4 Ekim 1957",
+    "category": "science_tech",
+    "short_desc_tr": "Sovyetler Birliği, ilk yapay uydu Sputnik 1'i yörüngeye yerleştirerek Uzay Yarışı'nı başlattı.",
+    "actors": ["Sergey Korolyov", "Nikita Hruşçov", "Dwight D. Eisenhower"],
+    "keywords_tr": ["sputnik", "uydu", "uzay", "sovyet", "uzay yarışı", "korolyov", "roket", "yörünge"],
+    "keywords_en": ["sputnik", "satellite", "space", "soviet", "space race", "korolev", "rocket", "orbit"],
+    "divergence_year": 1957,
+    "preset_interventions": [
+      {"title": "ABD ilk uyduyu fırlatır", "description": "Vanguard yerine Redstone tabanlı bir roketle ABD, 1956'da ilk uyduyu yörüngeye yerleştirir.", "year": 1956},
+      {"title": "R-7 fırlatması başarısız olur", "description": "Sputnik'i taşıyan R-7 roketi fırlatmada patlar ve Sovyet programı bir yıl gecikir.", "year": 1957},
+      {"title": "Uzayda ortak araştırma anlaşması", "description": "ABD ve SSCB, Uluslararası Jeofizik Yılı kapsamında ortak uydu programı kurar.", "year": 1957}
+    ]
+  },
+  {
+    "id": "apollo11_moon_landing",
+    "name_tr": "Apollo 11 ve Ay'a İlk İnsanlı İniş",
+    "name_en": "Apollo 11 Moon landing",
+    "year": 1969,
+    "date": "20 Temmuz 1969",
+    "category": "exploration",
+    "short_desc_tr": "NASA'nın Apollo 11 görevinde Neil Armstrong ve Buzz Aldrin Ay yüzeyine inen ilk insanlar oldu.",
+    "actors": ["Neil Armstrong", "Buzz Aldrin", "Michael Collins", "John F. Kennedy", "NASA"],
+    "keywords_tr": ["apollo", "ay", "ay'a iniş", "armstrong", "aldrin", "nasa", "uzay"],
+    "keywords_en": ["apollo", "moon", "landing", "armstrong", "aldrin", "nasa", "lunar", "saturn v"],
+    "divergence_year": 1969,
+    "preset_interventions": [
+      {"title": "İniş iptal edilir", "description": "Kartal modülü inişin son dakikalarında yakıt sorunu nedeniyle görevi iptal eder.", "year": 1969},
+      {"title": "Sovyetler Ay'a önce iner", "description": "Sovyet N1 programı başarılı olur ve bir kozmonot 1968'de Ay'a iner.", "year": 1968},
+      {"title": "Apollo programı genişletilir", "description": "ABD Kongresi Apollo bütçesini korur ve Ay'da kalıcı bir üs planı onaylanır.", "year": 1970}
+    ]
+  },
+  {
+    "id": "berlin_wall_fall",
+    "name_tr": "Berlin Duvarı'nın Yıkılması",
+    "name_en": "Fall of the Berlin Wall",
+    "year": 1989,
+    "date": "9 Kasım 1989",
+    "category": "war_politics",
+    "short_desc_tr": "Doğu Alman yönetiminin seyahat düzenlemesini açıklamasının ardından sınır kapıları açıldı ve Berlin Duvarı fiilen çöktü.",
+    "actors": ["Günter Schabowski", "Egon Krenz", "Mihail Gorbaçov", "Helmut Kohl"],
+    "keywords_tr": ["berlin duvarı", "berlin", "duvar", "doğu almanya", "soğuk savaş", "almanya birleşmesi", "gorbaçov"],
+    "keywords_en": ["berlin wall", "berlin", "wall", "east germany", "gdr", "cold war", "reunification", "gorbachev"],
+    "divergence_year": 1989,
+    "preset_interventions": [
+      {"title": "Schabowski yanlış açıklama yapmaz", "description": "Basın toplantısında yeni seyahat kuralının 'hemen' geçerli olduğu söylenmez; açılış kontrollü ilerler.", "year": 1989},
+      {"title": "Sınırda güç kullanılır", "description": "Doğu Alman yönetimi kalabalıklara karşı güç kullanma kararı alır.", "year": 1989},
+      {"title": "İki Almanya konfederasyon kurar", "description": "Hızlı birleşme yerine iki devlet uzun süreli bir konfederasyon modeli üzerinde anlaşır.", "year": 1990}
+    ]
+  }
+]

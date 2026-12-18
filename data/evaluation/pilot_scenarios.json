@@ -1,0 +1,217 @@
+{
+ "_meta": {
+  "note": "Proje ekibinin yazdığı 30 bağımsız test senaryosu. WhatIfBench içeriği değildir; senaryo üretici promptlarında kullanılmaz. pilot=true olan 4 senaryo pilot testtir."
+ },
+ "scenarios": [
+  {
+   "scenario_id": "p01",
+   "event_id": "fall_of_constantinople",
+   "intervention": "Venedik ve Ceneviz'den gelen büyük yardım donanması kuşatmanın ilk haftalarında şehre ulaşır.",
+   "year": 1453,
+   "pilot": true
+  },
+  {
+   "scenario_id": "p02",
+   "event_id": "fall_of_constantinople",
+   "intervention": "II. Mehmed kuşatmayı 1454 baharına erteler.",
+   "year": 1453,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p03",
+   "event_id": "fall_of_constantinople",
+   "intervention": "Urban'ın ücreti Bizans tarafından ödenir ve toplar surları savunmak için dökülür.",
+   "year": 1452,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p04",
+   "event_id": "columbus_americas",
+   "intervention": "Kastilya tacı Kolomb'un önerisini kesin olarak reddeder.",
+   "year": 1492,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p05",
+   "event_id": "columbus_americas",
+   "intervention": "Kolomb'un Atlantik seferini Portekiz tacı finanse eder.",
+   "year": 1492,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p06",
+   "event_id": "columbus_americas",
+   "intervention": "Tordesillas Antlaşması imzalanmaz ve Kastilya ile Portekiz arasında deniz savaşı çıkar.",
+   "year": 1494,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p07",
+   "event_id": "printing_press_spread",
+   "intervention": "Gutenberg, Fust ile uzlaşır ve atölyesinin denetimini elinde tutar.",
+   "year": 1455,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p08",
+   "event_id": "printing_press_spread",
+   "intervention": "Papalık matbaaları erken dönemde sıkı lisans sistemine bağlar.",
+   "year": 1460,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p09",
+   "event_id": "printing_press_spread",
+   "intervention": "Bir Mainz ustası İstanbul'a davet edilir ve Arap harfli baskı denemeleri başlar.",
+   "year": 1458,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p10",
+   "event_id": "french_revolution",
+   "intervention": "XVI. Louis, Necker'i görevde tutar ve reform programını destekler.",
+   "year": 1789,
+   "pilot": true
+  },
+  {
+   "scenario_id": "p11",
+   "event_id": "french_revolution",
+   "intervention": "Kral Haziran 1789'da Ulusal Meclis'i tanır ve anayasal monarşiyi kabul eder.",
+   "year": 1789,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p12",
+   "event_id": "french_revolution",
+   "intervention": "Kraliyet ailesinin Varennes kaçışı başarılı olur.",
+   "year": 1791,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p13",
+   "event_id": "industrial_revolution",
+   "intervention": "James Watt'ın ayrı yoğuşturucu patenti reddedilir.",
+   "year": 1769,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p14",
+   "event_id": "industrial_revolution",
+   "intervention": "Parlamento çalışma saatlerini ve çocuk işçiliğini erken dönemde sınırlar.",
+   "year": 1775,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p15",
+   "event_id": "industrial_revolution",
+   "intervention": "Watt, Boulton yerine Fransız bir ortakla çalışır ve üretim Fransa'da başlar.",
+   "year": 1774,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p16",
+   "event_id": "telephone_invention",
+   "intervention": "Telefon patenti Elisha Gray'e verilir.",
+   "year": 1876,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p17",
+   "event_id": "telephone_invention",
+   "intervention": "Western Union, Bell'in patentini satın alma teklifini kabul eder.",
+   "year": 1876,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p18",
+   "event_id": "telephone_invention",
+   "intervention": "Meucci geçici patent başvurusunu yenileyecek parayı bulur.",
+   "year": 1874,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p19",
+   "event_id": "wright_flight",
+   "intervention": "Flyer 17 Aralık 1903'te kalkışta ağır hasar görür ve proje askıya alınır.",
+   "year": 1903,
+   "pilot": true
+  },
+  {
+   "scenario_id": "p20",
+   "event_id": "wright_flight",
+   "intervention": "Wright kardeşler tasarımlarını açıkça paylaşır ve patent davalarından kaçınır.",
+   "year": 1906,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p21",
+   "event_id": "wright_flight",
+   "intervention": "ABD ordusu 1905'te Wright uçağı için kapsamlı sözleşme imzalar.",
+   "year": 1905,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p22",
+   "event_id": "ww1_outbreak",
+   "intervention": "Franz Ferdinand'a yönelik suikast girişimi başarısız olur.",
+   "year": 1914,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p23",
+   "event_id": "ww1_outbreak",
+   "intervention": "Sırbistan Avusturya-Macaristan ültimatomunun tüm maddelerini kabul eder.",
+   "year": 1914,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p24",
+   "event_id": "ww1_outbreak",
+   "intervention": "Britanya Belçika'nın işgaline rağmen savaşa girmez.",
+   "year": 1914,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p25",
+   "event_id": "sputnik_launch",
+   "intervention": "Sputnik'i taşıyan R-7 roketi fırlatmada patlar.",
+   "year": 1957,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p26",
+   "event_id": "sputnik_launch",
+   "intervention": "ABD ve SSCB ortak bir uydu programı kurar.",
+   "year": 1957,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p27",
+   "event_id": "apollo11_moon_landing",
+   "intervention": "Kartal modülü inişin son dakikalarında görevi iptal eder.",
+   "year": 1969,
+   "pilot": true
+  },
+  {
+   "scenario_id": "p28",
+   "event_id": "apollo11_moon_landing",
+   "intervention": "ABD Kongresi Apollo bütçesini korur ve Ay üssü planı onaylanır.",
+   "year": 1970,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p29",
+   "event_id": "berlin_wall_fall",
+   "intervention": "Schabowski yeni seyahat kuralının hemen geçerli olduğunu söylemez; açılış kontrollü ilerler.",
+   "year": 1989,
+   "pilot": false
+  },
+  {
+   "scenario_id": "p30",
+   "event_id": "berlin_wall_fall",
+   "intervention": "İki Almanya hızlı birleşme yerine konfederasyon modeli üzerinde anlaşır.",
+   "year": 1990,
+   "pilot": false
+  }
+ ]
+}

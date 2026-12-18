@@ -1,0 +1,19 @@
+{
+  "counterfactual_history_reasoning": {
+    "status": "indirilmedi"
+  },
+  "WhatIfBench": {
+    "status": "indirilmedi"
+  },
+  "seed_knowledge_base": {
+    "status": "ok",
+    "rows": 58,
+    "events": 11,
+    "year_range": [
+      1440,
+      1991
+    ],
+    "duplicate_source_ids": 0,
+    "language": "en (özet), title_tr: tr"
+  }
+}
